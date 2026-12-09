@@ -1,6 +1,6 @@
 cask "markdrip" do
-  version "1.0.10"
-  sha256 "20e25e497533ea85618fa9984da6267a0fbf61a369f67586754a42794ad3c60c"
+  version "1.0.11"
+  sha256 "27509671ad9c7fb8dcbece0801c7db9f793b1b671da6c9f0dd2e4c67cb1dfdbd"
 
   url "https://markdrip.app/releases/#{version}/markdrip-#{version}.dmg"
   name "Markdrip"
